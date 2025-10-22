@@ -1,0 +1,7 @@
+../Drivers/Lora/SX1278_hw.c:12:7:SX1278_hw_init	16	static
+../Drivers/Lora/SX1278_hw.c:17:7:SX1278_hw_SetNSS	16	static
+../Drivers/Lora/SX1278_hw.c:22:6:SX1278_hw_Reset	16	static
+../Drivers/Lora/SX1278_hw.c:33:6:SX1278_hw_SPICommand	16	static
+../Drivers/Lora/SX1278_hw.c:40:9:SX1278_hw_SPIReadByte	32	static
+../Drivers/Lora/SX1278_hw.c:51:6:SX1278_hw_DelayMs	16	static
+../Drivers/Lora/SX1278_hw.c:55:5:SX1278_hw_GetDIO0	16	static

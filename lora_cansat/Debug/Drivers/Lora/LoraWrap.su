@@ -1,0 +1,4 @@
+../Drivers/Lora/LoraWrap.c:27:6:LoRa_Init	48	static
+../Drivers/Lora/LoraWrap.c:55:6:LoRa_LoadTestData	4	static
+../Drivers/Lora/LoraWrap.c:73:5:LoRa_TransmitTelemetry	24	static
+../Drivers/Lora/LoraWrap.c:106:5:LoRa_ReceiveTelemetry	32	static
